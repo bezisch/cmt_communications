@@ -17,10 +17,10 @@ Figures:
 
 Tables and data:
 
-- `statement_counts_by_audience.xlsx` / `.tex` — confident, skeptical, and overall statement counts
-- `company_breakdown.xlsx` / `.tex` — counts by company
-- `doc_type_distribution.tex` — document types by audience
-- `search_terms_by_cmt.tex` — search terms per technology
-- `input_data_statements.tex` / `.csv` / `.pdf` — full coded statement table
-- `combined_manual_clara_cleaned_16.12.csv` — cleaned reviewed workbook
+- `statement_counts_by_audience.xlsx` / `.tex` - confident, skeptical, and overall statement counts
+- `company_breakdown.xlsx` / `.tex` - counts by company
+- `doc_type_distribution.tex` - document types by audience
+- `search_terms_by_cmt.tex` - search terms per technology
+- `input_data_statements.tex` / `.csv` / `.pdf` - full coded statement table
+- `combined_manual_clara_cleaned_16.12.csv` - cleaned reviewed workbook
 
